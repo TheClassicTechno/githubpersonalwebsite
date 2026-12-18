@@ -1,0 +1,9 @@
+Juli Huang portfolio audit • December 18, 2026
+Audience: a technical recruiter screening for AI research engineering and a founder looking for someone who can build and evaluate a product.
+
+1. The introduction gave a research question, but answering “What has Juli personally delivered?” required reading several sections. Lead with a first-author publication and a deployed incident-triage agent. Put a direct paper link next to the introduction.
+2. Six internship entries separated the introduction from the current labs and research. Move current lab work, publications and applied projects ahead of industry. Match the navigation to the reading order.
+3. The hero repeated the degree and spent three paragraphs on background before the reader reached the work. Keep tools, coursework and personal interests visible in a compact paragraph.
+4. The understated MACS description hid ownership and the practical discovery. Identify Juli’s implementation work and the checker’s false passes, with the existing audit artifacts alongside the claim.
+5. The hospital robot project described only what the team tested. State Juli’s simulator contribution separately from the team evaluation and retain the submission status.
+6. The industry headings identified employers and teams but left seniority ambiguous. Mark these roles as internships. Put the hiring contact beside the paper link so a reader can follow up immediately.

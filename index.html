@@ -1,34 +1,783 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Juli Huang · AI Research</title><meta name="description" content="Juli Huang's research at Stanford on reliable language models, multi-agent evaluation, robotics and medical imaging."><link rel="stylesheet" href="style.css?v=floral-2"><header><a class="brand" href="#about">Juli Huang</a><nav><a href="#about">About</a><a href="#research">Research</a><a href="#projects">Course + Personal Projects</a><a href="#experience">Industry Experience</a><a href="#awards">Awards</a><a href="#contact">Contact</a></nav></header><main>
-<section class="intro" id="about"><div class="cover"><img class="cover-flower" src="assets/blossoms.jpg" width="380" height="470" alt="" fetchpriority="high"><div class="opening"><h1>Juli <i>Huang</i></h1><strong class="degree">BS + MS in AI + CS at Stanford · Graduating June 2028</strong><div class="profiles" role="group" aria-label="Profiles and email">
-<a href="https://scholar.google.com/citations?user=RNblwp0AAAAJ"><span class="icon"><img src="assets/googlescholar.svg" alt="" width="18" height="18"></span>Google Scholar</a>
-<a href="https://openreview.net/profile?id=~Juli_Huang1"><span class="icon"><img src="assets/openreview.svg" alt="" width="18" height="18"></span>OpenReview</a>
-<a href="https://www.linkedin.com/in/juliahuang-/"><span class="icon"><img src="assets/linkedin.svg" alt="" width="18" height="18"></span>LinkedIn</a>
-<a href="https://medium.com/@technojules"><span class="icon"><img src="assets/medium.svg" alt="" width="18" height="18"></span>Medium</a>
-<a href="https://julihuang.substack.com/"><span class="icon"><img src="assets/substack.svg" alt="" width="18" height="18"></span>Substack</a>
-<a href="https://x.com/juli_huang7"><span class="icon"><img src="assets/x.svg" alt="" width="18" height="18"></span>X</a>
-<a href="https://github.com/TheClassicTechno"><span class="icon"><img src="assets/github.svg" alt="" width="18" height="18"></span>GitHub</a>
-<a href="https://devpost.com/technojules"><span class="icon"><img src="assets/devpost.svg" alt="" width="18" height="18"></span>Devpost</a>
-<a href="mailto:julih@stanford.edu"><span class="icon"><img src="assets/email.svg" alt="" width="18" height="18"></span>Email</a>
-</div><p class="lead">I build AI agents and test when their answers hold up.</p><p>At Waymo, I deployed an agent that helps engineers triage vehicle incidents. At Stanford, I compared 11 models for predicting cerebral blood flow from MRI. I’m the first author of the resulting MLHC paper.</p><div class="links"><a href="https://proceedings.mlr.press/v340/huang26b.html">Read my MLHC paper ↗</a><a href="mailto:julih@stanford.edu">julih@stanford.edu</a></div></div></div><aside class="bio"><h3>Coursework & interests</h3><p>My coursework spans vision, NLP, reinforcement learning, autonomous systems, networking and real analysis. I work in Python, PyTorch, NumPy, C++, Go, Swift and SQL. </p><h3>Outside the lab</h3><p>I minor in music, play classical piano, compose rap and EDM, and organize poker games.</p></aside></section>
-
-<section id="research"><h2>Current lab work</h2>
-<h3>Harvard Medical School</h3><p>I test whether medical language models change a diagnosis under repeated patient or specialist pushback. Across 897 cases, I evaluated an inference-time defense that checks evidence before revising an answer.</p>
-<h3>Stanford Student Robotics · HARP</h3><p>I train humanoid robots to reproduce human dance movements. Across 3,072 simulation trials, safety-constrained reinforcement learning reduced the Unitree G1’s fall rate from 10.8% to zero.</p><hr><small>PUBLICATIONS & PREPRINTS</small><h2>Selected research</h2><div class="papers"><article><small>Sole author · NeurIPS 2026 Interpretability as a Science Workshop</small><h3>When Do Attention-Head Ablations Support Causal Claims?</h3><p>In my December 2026 experiments, the target head’s median share of the contribution removed by naive post-projection ablation was just <strong>5–6%</strong> across GPT-2, DistilGPT2 and Qwen2.5. On GPT-2, replacing heads with position-specific means selected the same five heads as resampling. Zero ablation selected a different set.</p><div><a href="https://arxiv.org/abs/2610.00373">Paper</a> · <a href="https://github.com/TheClassicTechno/InterpretabilityNLPProject/blob/main/posters/latest-poster.pdf">Latest poster (PDF)</a> · <a href="https://github.com/TheClassicTechno/InterpretabilityNLPProject">Code</a></div></article><article><small>Sole author · 2026 preprint</small><h3>What Should an Agent Remember?</h3><p>Does a memory system retrieve evidence better, or does it keep more history? On 470 LongMemEval-S questions, the advantage over recency fell from <strong>33.2 to 4.0 percentage points</strong> in evidence recall when both methods read the same 50 most recent turns.</p><div><a href="https://arxiv.org/abs/2610.00366">Paper</a> · <a href="https://github.com/TheClassicTechno/MemoryLLMAgentProject">Code</a></div></article><article><small>First author · MLHC 2026, PMLR 340</small><h3>Predicting cerebral blood flow in Moyamoya disease</h3><p>Our 3D conditional autoencoder predicted post-acetazolamide blood flow from baseline MRI. It had the lowest whole-brain mean absolute error in our comparison, yet underestimated the average regional increase in blood flow.</p><div><a href="https://proceedings.mlr.press/v340/huang26b.html">Paper</a> · <a href="https://github.com/TheClassicTechno/cae3d-moyamoya-cbf-synthesis">Code and results</a></div></article><article><small>First author · NeurIPS 2026 Verify-Agents Workshop</small><h3>Do Reasoning-Quality Metrics Predict Better Decisions?</h3><p>Across 210 runs on 35 simulated portfolio scenarios, we found no detectable association between reasoning scores and Sharpe ratios (pooled r = 0.07, scenario-clustered 95% CI −0.13 to 0.25).</p><div><a href="https://github.com/TheClassicTechno/cs372research/blob/main/neuripsworkshoppaper.pdf">Paper</a> · <a href="https://github.com/TheClassicTechno/cs372research/blob/main/posters/latest-poster.pdf">Latest poster (PDF)</a> · <a href="https://github.com/TheClassicTechno/cs372research">Code and data</a></div></article><article><small>First author · NeurIPS 2026 Verify-Agents Workshop</small><h3>Verifying Persistent Constraint Compliance in Multi-Turn LLM Agents</h3><p>I led development of MACS, a shopping assistant that remembers preferences across turns, and audited its verifier. The checker gave 149 of 150 runs a perfect score, even when the agent violated a shopper’s constraint.</p><div><a href="https://openreview.net/forum?id=qj9vmXVqRY">Paper (OpenReview)</a> · <a href="https://github.com/interactive-decision-support-system/idss-backend/blob/main/posters/latest-poster.pdf">Latest poster (PDF)</a> · <a href="https://github.com/interactive-decision-support-system/idss-backend">MACS</a> · <a href="https://github.com/interactive-decision-support-system/idss-backend/tree/main/neurips/release/macs_verifier_audit">Audit code and stored outputs</a></div></article></div></section>
-<section id="projects"><h2>Course + personal projects</h2>
-<div class="project"><h3>Medical QA sycophancy · Stanford CS224N</h3><p>My team studied how reward design affects a model’s willingness to agree with a patient who challenges its answer. We compared supervised fine-tuning and reinforcement learning on medical questions.</p><a href="https://github.com/TheClassicTechno/cs224nresearch/blob/main/posters/latest-poster.pdf">Latest poster (PDF)</a> · <a href="https://github.com/TheClassicTechno/cs224nresearch">Code</a></div><div class="project"><h3>Hospital delivery robots · Stanford CS238</h3><p>When should a robot recheck a delivery request before boarding an elevator? I built the hospital simulator and modeled how the robot updates its beliefs when reports arrive late. Our team evaluated planning strategies across 126,000 simulated episodes. Submitted to ICAPS 2027.</p><a href="https://github.com/TheClassicTechno/To-Check-or-Not-to-Check-Commitment-Aware-Task-Verification-for-Hospital-Delivery-Robots">GitHub</a> · <a href="https://github.com/TheClassicTechno/To-Check-or-Not-to-Check-Commitment-Aware-Task-Verification-for-Hospital-Delivery-Robots#readme">Methods & results</a></div><div class="project"><h3>VisionGuard · TreeHacks</h3><p>My team used vision-language models to interpret driver behavior in video footage. We won the Tesla Autonomy Grand Prize at TreeHacks 2025.</p><a href="https://github.com/TheClassicTechno/VisionGuard-AI-for-Safer-Driving">GitHub</a> · <a href="https://devpost.com/software/visionguard-smart-vision-for-smarter-driving">Team write-up & demo</a></div><div class="project"><h3>Options mispricing · Stanford CS229</h3><p>I led a three-person team comparing kernel PCA, SVMs and ensemble models on AAPL options. Our paper appeared in volume 3 of Stanford’s Machina journal.</p><a href="https://github.com/TheClassicTechno/DetectMispricedOptionsResearch_CS229">GitHub</a> · <a href="https://online.fliphtml5.com/symsyssociety/Machina_issue3/">Paper in Machina, issue 3</a></div></section>
-<section id="experience"><h2>Industry internships</h2><ul class="roles"><li><img src="logos/waymo.png" alt="" width="32" height="32"><div><small>Jul – Sep 2026</small><h3>Waymo · Event Response</h3><p>Deployed a Gemini agent for vehicle incident triage and built checks to ground its reports in incident records and regulatory information.</p></div></li>
-<li><img src="logos/apple.png" alt="" width="32" height="32"><div><small>Apr – Jul 2026</small><h3>Apple · CoreMotion</h3><p>Fine-tuned on-device motion models for wheelchair users using over eight hours of wearable sensor data, improving tracking accuracy by 15%.</p></div></li>
-<li><div><small>Jan – Mar 2026</small><h3>InnerAura Labs · Machine Learning</h3><p>Investigated how language-model agents store information and retrieve it for later decisions.</p></div></li>
-<li><img src="logos/uber.png" alt="" width="32" height="32"><div><small>Sep – Nov 2025</small><h3>Uber · Financial Risk Management</h3><p>Built a Flink SQL pipeline and Go service that turned payment events into follow-up tasks, with retries for failed events.</p></div></li>
-<li><img src="logos/apple.png" alt="" width="32" height="32"><div><small>Summer 2025</small><h3>Apple · Safari Networking</h3><p>Contributed to Safari’s networking software as a software engineering intern.</p></div></li>
-<li><img src="logos/google.png" alt="" width="32" height="32"><div><small>Jun – Sep 2024</small><h3>Google · Ads Finance</h3><p>Built and tested nine C++ spam-detection features and improved Python and MySQL processing for customer data.</p></div></li>
-</ul></section>
-<section id="awards"><h2>Awards & recognition</h2><div class="honors"><div><h3>Quant trading</h3><ul><li>UChicago Trading Competition · first overall among 162 participants.</li><li>Citadel Datathon · second place. Citadel Terminal Coding Contest · fourth.</li><li>Jane Street FTTP electronic trading challenge · tenth. IMC Prosperity · top 11%.</li><li>Harvard Trading Competition · top 12 of 40+ teams.</li><li>Berkeley Trading Competition · 45th of 150+ in electronic trading and second of 24 in the Citadel game.</li><li>Optiver Delta Dash at Stanford · second of 50 in round two of manual trading.</li></ul></div>
-<div><h3>Engineering & hackathons</h3><ul><li>TreeHacks · Tesla Autonomy Grand Prize, top three of 260+ teams. First place in the accompanying Kaggle contest.</li><li>Devpost STEM Explorer’s Contest · first place for environmental audio classification.</li><li>SpaceCityHacks · third of 164. TechTogether Atlanta · 14th of 165. PixelHacks · first place.</li><li>BPA Java contest and programming test · 12th overall and highest-ranked female competitor.</li><li>Deloitte Team Tech Challenge · first place. Technovation Global Challenge · quarterfinalist.</li><li>Google intern puzzle hunt · top 19%. UCF programming competition · top 27%.</li></ul></div>
-<div><h3>Research</h3><ul><li>STEAMz at Schoolcraft College · first-place STEM/AI poster and $5,000 prize.</li><li>IEEE-SEM · second in the poster competition among 50+ presenters.</li><li>SEFMD science fair · fourth place for environmental sound classification.</li><li>HECKTOR 2022 · top placement in the tumor segmentation challenge.</li><li>NCUR · invited high school presenter. IRCYS · grand finalist for research on cancer detection.</li><li>VESSL AI Research Salon · invited MACS speaker and recipient of $200 in GPU credits.</li></ul></div>
-<div><h3>Academics & service</h3><ul><li>National Merit finalist and Coca-Cola Scholars finalist (top 300).</li><li>SWE Detroit Scholarship recipient. National AP Scholar and AP Scholar with Distinction.</li><li>Summa cum laude and Dean’s List.</li><li>Chegg Global Student Prize · top 50. Daily Point of Light Award.</li><li>The Detroit News · Outstanding Graduates recognition. Featured in MetroParent.</li><li>D. E. Shaw Nexus Fellowship and Jane Street FTTP program selection.</li></ul></div>
-<div><h3>Classical piano</h3><ul><li>First prizes at Vivo International, Crescendo International and Carmel Klavier International.</li><li>Elite International Piano Competition · first prize and Carnegie Hall invitation.</li><li>Music-Fest · Grand Prix, the highest of six prize levels, and Carnegie Hall invitation.</li><li>Bradshaw & Buono International · fourth of 204 applicants.</li><li>International Grand Prix Piano Competition · semifinalist, with an average jury score of 93/100.</li></ul></div>
-<div><h3>Poker, chess & games</h3><ul><li>Stanford–Berkeley Poker Tournament · 14th of 150+ and second-ranked female player in 2025. Top 70 of 240+ and fifth-ranked female player in 2024.</li><li>SoCal Poker Tournament · 19th of 120+ and fourth-ranked female player in person. Top 30 of 100 online.</li><li>SIG Poker Showdown · 26th of 108+. SIG Discovery Day · two Liar’s Dice wins.</li><li>PokerNow · three sit-and-go wins and 297th of 6,114 in season five.</li><li>Chess.com · 11th of 204 in Crystal Division and third of 50 in Elite Division.</li></ul></div>
-</div></section>
-<section id="contact"><h2>Contact</h2><p>I’m open to AI research and research engineering opportunities.</p><div class="links"><a href="mailto:julih@stanford.edu">julih@stanford.edu ↗</a></div></section>
-</main><footer>© 2026 Juli Huang</footer></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Juli Huang · AI Research</title>
+    <meta
+      name="description"
+      content="Juli Huang's research at Stanford on reliable language models, multi-agent evaluation, robotics and medical imaging."
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/newsreader.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css?v=7" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#about">Juli Huang</a>
+      <nav>
+        <a href="#research">Research</a><a href="#projects">Projects</a
+        ><a href="#blogs">Blogs</a><a href="#experience">Experience</a
+        ><a href="#awards">Awards</a
+        ><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section id="about">
+        <div>
+          <h1>Juli <i>Huang</i></h1>
+          <p>
+            I study AI reliability and safety at Stanford. I work on medical
+            imaging and test when patient pushback changes a model’s diagnosis.
+            I also check whether multi-agent systems keep following instructions
+            across turns.
+          </p>
+          <small>Stanford University · AI &amp; Computer Science</small>
+          <small class="degrees">
+            <bdi>Bachelor’s · June 2027</bdi>
+            <i aria-hidden="true"> / </i>
+            <bdi>Master’s · June 2028</bdi>
+          </small>
+          <div class="profiles" role="group" aria-label="Profiles and email">
+            <a href="https://github.com/TheClassicTechno"
+              ><img
+                src="assets/github.svg"
+                width="18"
+                height="18"
+                alt=""
+              />GitHub</a
+            ><a href="https://x.com/juli_huang7"
+              ><img src="assets/x.svg" width="18" height="18" alt="" />X</a
+            ><a href="mailto:julih@stanford.edu"
+              ><img
+                src="assets/email.svg"
+                width="18"
+                height="18"
+                alt=""
+              />Email</a
+            ><a href="https://scholar.google.com/citations?user=RNblwp0AAAAJ"
+              ><img
+                src="assets/googlescholar.svg"
+                width="18"
+                height="18"
+                alt=""
+              />Google Scholar</a
+            ><a href="https://www.linkedin.com/in/juliahuang-/"
+              ><img
+                src="assets/linkedin.svg"
+                width="18"
+                height="18"
+                alt=""
+              />LinkedIn</a
+            ><a href="https://openreview.net/profile?id=~Juli_Huang1"
+              ><img
+                src="assets/openreview.svg"
+                width="18"
+                height="18"
+                alt=""
+              />OpenReview</a
+            ><a href="https://medium.com/@technojules"
+              ><img
+                src="assets/medium.svg"
+                width="18"
+                height="18"
+                alt=""
+              />Medium</a
+            ><a href="https://julihuang.substack.com/"
+              ><img
+                src="assets/substack.svg"
+                width="18"
+                height="18"
+                alt=""
+              />Substack</a
+            ><a href="https://devpost.com/technojules"
+              ><img
+                src="assets/devpost.svg"
+                width="18"
+                height="18"
+                alt=""
+              />Devpost</a
+            >
+          </div>
+        </div>
+        <div class="artwork">
+          <img
+            class="flower"
+            src="assets/blossoms.jpg"
+            alt=""
+            width="1500"
+            height="1875"
+          />
+          <img src="assets/orbit.svg" alt="" width="500" height="350" />
+        </div>
+      </section>
+      <section id="research" class="split">
+        <h2>Current lab work</h2>
+        <div>
+          <article>
+            <h3 class="with-logo">
+              <img src="logos/hms.svg" width="34" height="34" alt="" />Harvard
+              Medical School
+            </h3>
+            <p>
+              I work with Professors
+              <a
+                href="https://learn.hms.harvard.edu/about/leadership-faculty/faculty/pranav-rajpurkar"
+                >Pranav Rajpurkar</a
+              >
+              (Harvard Medical School) and
+              <a href="https://ysph.yale.edu/profile/luyang-luo/">Luyang Luo</a>
+              (Yale School of Public Health).
+            </p>
+            <p>
+              I test whether medical language models change a diagnosis under
+              repeated patient or specialist pushback. Across 897 cases, I
+              evaluated an inference-time defense that checks evidence before
+              revising an answer.
+            </p>
+          </article>
+          <article>
+            <h3 class="with-logo">
+              <img
+                src="logos/stanford.png"
+                width="34"
+                height="34"
+                alt=""
+              />Stanford Student Robotics · HARP
+            </h3>
+            <p>
+              I train humanoid robots to reproduce human dance movements. Across
+              3,072 simulation trials, safety-constrained reinforcement learning
+              reduced the Unitree G1’s fall rate from 10.8% to zero.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="publications">
+        <h2>Selected publications &amp; preprints</h2>
+        <article class="split">
+          <small
+            >NeurIPS 2026 Verify-Agents Workshop<span>First author</span></small
+          >
+          <div>
+            <h3>
+              Verifying Persistent Constraint Compliance in Multi-Turn LLM
+              Agents
+            </h3>
+            <p>
+              I worked on this project in Stanford’s Language Data and Reasoning
+              (LDR) Lab with Professors
+              <a href="https://www.mit.edu/~golrezae/">Negin Golrezaei</a> (MIT)
+              and
+              <a href="https://ldr.stanford.edu/people/amin-saberi/"
+                >Amin Saberi</a
+              >
+              (Stanford).
+            </p>
+            <p>
+              I led development of MACS, a shopping assistant that remembers
+              preferences across turns, and audited its verifier. The checker
+              gave 149 of 150 runs a perfect score, even when the agent violated
+              a shopper’s constraint.
+            </p>
+            <div>
+              <a href="https://openreview.net/forum?id=qj9vmXVqRY"
+                >Paper (OpenReview)</a
+              >
+              ·
+              <a
+                href="https://github.com/interactive-decision-support-system/idss-backend/blob/main/posters/latest-poster.pdf"
+                >Latest poster (PDF)</a
+              >
+              ·
+              <a
+                href="https://github.com/interactive-decision-support-system/idss-backend"
+                >MACS</a
+              >
+              ·
+              <a
+                href="https://github.com/interactive-decision-support-system/idss-backend/tree/main/neurips/release/macs_verifier_audit"
+                >Audit code and stored outputs</a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="split">
+          <small
+            >NeurIPS 2026 Verify-Agents Workshop<span>First author</span></small
+          >
+          <div>
+            <h3>Do Reasoning-Quality Metrics Predict Better Decisions?</h3>
+            <p>
+              Professor
+              <a href="https://cs372.stanford.edu/">Edward Y. Chang</a> mentored
+              this project for Stanford CS372.
+            </p>
+            <p>
+              Across 210 runs on 35 simulated portfolio scenarios, we found no
+              detectable association between reasoning scores and Sharpe ratios
+              (pooled r = 0.07, scenario-clustered 95% CI −0.13 to 0.25).
+            </p>
+            <div>
+              <a
+                href="https://github.com/TheClassicTechno/cs372research/blob/main/neuripsworkshoppaper.pdf"
+                >Paper</a
+              >
+              ·
+              <a
+                href="https://github.com/TheClassicTechno/cs372research/blob/main/posters/latest-poster.pdf"
+                >Latest poster (PDF)</a
+              >
+              ·
+              <a href="https://github.com/TheClassicTechno/cs372research"
+                >Code and data</a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="split">
+          <small
+            >NeurIPS 2026 Interpretability as a Science Workshop<span
+              >Sole author · Personal project</span
+            ></small
+          >
+          <div>
+            <h3>When Do Attention-Head Ablations Support Causal Claims?</h3>
+            <p>
+              In my December 2026 experiments, the target head’s median share of
+              the contribution removed by naive post-projection ablation was
+              just <strong>5–6%</strong> across GPT-2, DistilGPT2 and Qwen2.5.
+              On GPT-2, replacing heads with position-specific means selected
+              the same five heads as resampling. Zero ablation selected a
+              different set.
+            </p>
+            <div>
+              <a href="https://arxiv.org/abs/2610.00373">Paper</a> ·
+              <a
+                href="https://github.com/TheClassicTechno/InterpretabilityNLPProject/blob/main/posters/latest-poster.pdf"
+                >Latest poster (PDF)</a
+              >
+              ·
+              <a
+                href="https://github.com/TheClassicTechno/InterpretabilityNLPProject"
+                >Code</a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="split">
+          <small
+            >2026 preprint<span>Sole author · Personal project</span></small
+          >
+          <div>
+            <h3>What Should an Agent Remember?</h3>
+            <p>
+              Does a memory system retrieve evidence better, or does it keep
+              more history? On 470 LongMemEval-S questions, the advantage over
+              recency fell from
+              <strong>33.2 to 4.0 percentage points</strong> in evidence recall
+              when both methods read the same 50 most recent turns.
+            </p>
+            <div>
+              <a href="https://arxiv.org/abs/2610.00366">Paper</a> ·
+              <a
+                href="https://github.com/TheClassicTechno/MemoryLLMAgentProject"
+                >Code</a
+              >
+            </div>
+          </div>
+        </article>
+        <article class="split">
+          <small>MLHC 2026, PMLR 340<span>First author</span></small>
+          <div>
+            <h3>Predicting cerebral blood flow in Moyamoya disease</h3>
+            <p>
+              For this project with Stanford’s CNS Lab and School of Medicine,
+              my mentors were
+              <a href="https://med.stanford.edu/profiles/mosszhao">Moss Zhao</a>
+              and
+              <a href="https://med.stanford.edu/mimi/people/CurrentLab.html"
+                >Camila González</a
+              >.
+            </p>
+            <p>
+              Our 3D conditional autoencoder predicted post-acetazolamide blood
+              flow from baseline MRI. It had the lowest whole-brain mean
+              absolute error among the 11 models I compared, yet underestimated
+              the average regional increase in blood flow.
+            </p>
+            <div>
+              <a href="https://proceedings.mlr.press/v340/huang26b.html"
+                >Paper</a
+              >
+              ·
+              <a
+                href="https://github.com/TheClassicTechno/cae3d-moyamoya-cbf-synthesis"
+                >Code and results</a
+              >
+            </div>
+          </div>
+        </article>
+      </section>
+      <section id="projects">
+        <h2>Course &amp; personal projects</h2>
+        <article class="split">
+          <small>2026 · Stanford CS238</small>
+          <div>
+            <h3>Hospital delivery robots</h3>
+            <p>
+              When should a robot recheck a delivery request before boarding an
+              elevator? I built the hospital simulator and modeled how the robot
+              updates its beliefs when reports arrive late. Our team evaluated
+              planning strategies across 126,000 simulated episodes. Submitted
+              to ICAPS 2027.
+            </p>
+            <a
+              href="https://github.com/TheClassicTechno/To-Check-or-Not-to-Check-Commitment-Aware-Task-Verification-for-Hospital-Delivery-Robots"
+              >GitHub</a
+            >
+            ·
+            <a
+              href="https://github.com/TheClassicTechno/To-Check-or-Not-to-Check-Commitment-Aware-Task-Verification-for-Hospital-Delivery-Robots#readme"
+              >Methods & results</a
+            >
+          </div>
+        </article>
+        <article class="split">
+          <small>2026 · Stanford CS224N</small>
+          <div>
+            <h3>Medical QA sycophancy</h3>
+            <p>
+              My team studied how reward design affects a model’s willingness to
+              agree with a patient who challenges its answer. We compared
+              supervised fine-tuning and reinforcement learning on medical
+              questions. Our paper examines how the choice of grader and
+              response length limit affect the scores.
+            </p>
+            <a href="https://arxiv.org/abs/2612.39972">Paper (arXiv)</a>
+            ·
+            <a
+              href="https://github.com/TheClassicTechno/cs224nresearch/blob/main/posters/latest-poster.pdf"
+              >Latest poster (PDF)</a
+            >
+            ·
+            <a href="https://github.com/TheClassicTechno/cs224nresearch"
+              >Code</a
+            >
+          </div>
+        </article>
+        <article class="split">
+          <small>2025 · Stanford CS229</small>
+          <div>
+            <h3>Options mispricing</h3>
+            <p>
+              I led a three-person team comparing kernel PCA, SVMs and ensemble
+              models on AAPL options. Our paper appeared in volume 3 of
+              Stanford’s Machina journal.
+            </p>
+            <a
+              href="https://github.com/TheClassicTechno/DetectMispricedOptionsResearch_CS229"
+              >GitHub</a
+            >
+            ·
+            <a href="https://online.fliphtml5.com/symsyssociety/Machina_issue3/"
+              >Paper in Machina, issue 3</a
+            >
+          </div>
+        </article>
+        <article class="split">
+          <small>2025 · TreeHacks</small>
+          <div>
+            <h3>VisionGuard</h3>
+            <p>
+              My team used vision-language models to interpret driver behavior
+              in video footage. We won the Tesla Autonomy Grand Prize at
+              TreeHacks 2025. I later extended the project with experiments
+              on 100 driving videos to see how changing the order of answer
+              choices or removing video frames affected model predictions.
+            </p>
+            <a
+              href="https://github.com/TheClassicTechno/VisionGuard-AI-for-Safer-Driving/blob/main/paper/VisionGuard.pdf"
+              >Paper (PDF)</a
+            >
+            ·
+            <a
+              href="https://github.com/TheClassicTechno/VisionGuard-AI-for-Safer-Driving"
+              >GitHub</a
+            >
+            ·
+            <a
+              href="https://devpost.com/software/visionguard-smart-vision-for-smarter-driving"
+              >Team write-up & demo</a
+            >
+          </div>
+        </article>
+      </section>
+      <section id="blogs">
+        <h2>Blogs</h2>
+        <ul>
+          <li class="split">
+            <small><time datetime="2026-12-28">Dec 28, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/can-an-ai-model-understand-whats"
+              >Can an AI Model Understand What’s Happening on the Road?</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-27">Dec 27, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/i-started-poking-at-llms-attention"
+              >I Started Poking at LLMs’ Attention Heads. Here’s What I Found.</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-22">Dec 22, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/my-ai-generated-a-realistic-brain"
+              >My AI Generated a Realistic Brain MRI. But Was It Medically Accurate?</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-20">Dec 20, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/my-ai-shopping-agent-passed-the-test"
+              >My AI Shopping Agent Passed the Test. But the Test Was Flawed.</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-18">Dec 18, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/sft-rlhf-rlaif-three-post-training"
+              >SFT, RLHF, RLAIF: Three Post-Training Methods to Teach LLMs What Good Means</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-18">Dec 18, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/how-different-types-of-ai-agents"
+              >How Different Types of AI Agents Make Decisions</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-18">Dec 18, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/how-can-machine-learning-aid-the"
+              >How Can Machine Learning Aid the Hearing Impaired?</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-18">Dec 18, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/how-do-those-ai-face-generator-things"
+              >How Do Those AI Face Generator things work?</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-18">Dec 18, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/deep-learning-in-binary-classification"
+              >Deep Learning in Binary Classification Examples</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-18">Dec 18, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/deep-learning-classification-its"
+              >Deep Learning Classification: Its Versatility</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-18">Dec 18, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/difference-between-machine-learning"
+              >Difference Between Machine Learning Tasks: Classification, Regression, Clustering</a
+            >
+          </li>
+          <li class="split">
+            <small><time datetime="2026-12-18">Dec 18, 2026</time></small>
+            <a href="https://julihuang.substack.com/p/what-are-light-fields-and-how-are"
+              >What are Light Fields and How Are They Related to Machine Learning?</a
+            >
+          </li>
+        </ul>
+        <a href="https://julihuang.substack.com/">Read more on Substack ↗</a>
+      </section>
+      <section id="experience">
+        <h2>Industry internships</h2>
+        <ul class="roles">
+          <li class="split">
+            <small>Jul – Sep 2026</small>
+            <div>
+              <h3 class="with-logo">
+                <img src="logos/waymo.png" width="34" height="34" alt="" />Waymo
+                · Event Response
+              </h3>
+              <p>
+                Deployed a Gemini agent for vehicle incident triage and built
+                checks to ground its reports in incident records and regulatory
+                information.
+              </p>
+            </div>
+          </li>
+          <li class="split">
+            <small>Apr – Jul 2026</small>
+            <div>
+              <h3 class="with-logo">
+                <img src="logos/apple.png" width="34" height="34" alt="" />Apple
+                · CoreMotion
+              </h3>
+              <p>
+                Fine-tuned on-device motion models for wheelchair users using
+                over eight hours of wearable sensor data, improving tracking
+                accuracy by 15%.
+              </p>
+            </div>
+          </li>
+          <li class="split">
+            <small>Jan – Mar 2026</small>
+            <div>
+              <h3>InnerAura Labs · Machine Learning</h3>
+              <p>
+                Investigated how language-model agents store information and
+                retrieve it for later decisions.
+              </p>
+            </div>
+          </li>
+          <li class="split">
+            <small>Sep – Nov 2025</small>
+            <div>
+              <h3 class="with-logo">
+                <img src="logos/uber.png" width="34" height="34" alt="" />Uber ·
+                Financial Risk Management
+              </h3>
+              <p>
+                Built a Flink SQL pipeline and Go service that turned payment
+                events into follow-up tasks, with retries for failed events.
+              </p>
+            </div>
+          </li>
+          <li class="split">
+            <small>Summer 2025</small>
+            <div>
+              <h3 class="with-logo">
+                <img src="logos/apple.png" width="34" height="34" alt="" />Apple
+                · Safari Networking
+              </h3>
+              <p>
+                As a software engineering intern, I worked on Safari networking
+                and made open-source contributions to WebKit.
+              </p>
+            </div>
+          </li>
+          <li class="split">
+            <small>Jun – Sep 2024</small>
+            <div>
+              <h3 class="with-logo">
+                <img
+                  src="logos/google.png"
+                  width="34"
+                  height="34"
+                  alt=""
+                />Google · Ads Finance
+              </h3>
+              <p>
+                Built and tested nine C++ spam-detection features and improved
+                Python and MySQL processing for customer data.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section id="awards">
+        <h2>Awards &amp; recognition</h2>
+        <article class="split">
+          <h3>Quant trading</h3>
+          <ul>
+            <li>
+              UChicago Trading Competition · first overall among 162
+              participants.
+            </li>
+            <li>
+              Citadel Datathon · second place. Citadel Terminal Coding Contest ·
+              fourth.
+            </li>
+            <li>
+              Jane Street FTTP electronic trading challenge · tenth. IMC
+              Prosperity · top 11%.
+            </li>
+            <li>Harvard Trading Competition · top 12 of 40+ teams.</li>
+            <li>
+              Berkeley Trading Competition · 45th of 150+ in electronic trading
+              and second of 24 in the Citadel game.
+            </li>
+            <li>
+              Optiver Delta Dash at Stanford · second of 50 in round two of
+              manual trading.
+            </li>
+          </ul>
+        </article>
+        <article class="split">
+          <h3>Engineering & hackathons</h3>
+          <ul>
+            <li>
+              TreeHacks · Tesla Autonomy Grand Prize, top three of 260+ teams.
+              First place in the accompanying Kaggle contest.
+            </li>
+            <li>
+              Devpost STEM Explorer’s Contest · first place for environmental
+              audio classification.
+            </li>
+            <li>
+              SpaceCityHacks · third of 164. TechTogether Atlanta · 14th of 165.
+              PixelHacks · first place.
+            </li>
+            <li>
+              BPA Java contest and programming test · 12th overall and
+              highest-ranked female competitor.
+            </li>
+            <li>
+              Deloitte Team Tech Challenge · first place. Technovation Global
+              Challenge · quarterfinalist.
+            </li>
+            <li>
+              Google intern puzzle hunt · top 19%. UCF programming competition ·
+              top 27%.
+            </li>
+          </ul>
+        </article>
+        <article class="split">
+          <h3>Research</h3>
+          <ul>
+            <li>
+              STEAMz at Schoolcraft College · first-place STEM/AI poster and
+              $5,000 prize.
+            </li>
+            <li>
+              IEEE-SEM · second in the poster competition among 50+ presenters.
+            </li>
+            <li>
+              SEFMD science fair · fourth place for environmental sound
+              classification.
+            </li>
+            <li>
+              HECKTOR 2022 · top placement in the tumor segmentation challenge.
+            </li>
+            <li>
+              NCUR · invited high school presenter. IRCYS · grand finalist for
+              research on cancer detection.
+            </li>
+            <li>
+              VESSL AI Research Salon · invited MACS speaker and recipient of
+              $200 in GPU credits.
+            </li>
+          </ul>
+        </article>
+        <article class="split">
+          <h3>Academics & service</h3>
+          <ul>
+            <li>
+              National Merit finalist and Coca-Cola Scholars finalist (top 300).
+            </li>
+            <li>
+              SWE Detroit Scholarship recipient. National AP Scholar and AP
+              Scholar with Distinction.
+            </li>
+            <li>Summa cum laude and Dean’s List.</li>
+            <li>
+              Chegg Global Student Prize · top 50. Daily Point of Light Award.
+            </li>
+            <li>
+              The Detroit News · Outstanding Graduates recognition. Featured in
+              MetroParent.
+            </li>
+            <li>
+              D. E. Shaw Nexus Fellowship and Jane Street FTTP program
+              selection.
+            </li>
+          </ul>
+        </article>
+        <article class="split">
+          <h3>Classical piano</h3>
+          <ul>
+            <li>
+              First prizes at Vivo International, Crescendo International and
+              Carmel Klavier International.
+            </li>
+            <li>
+              Elite International Piano Competition · first prize and Carnegie
+              Hall invitation.
+            </li>
+            <li>
+              Music-Fest · Grand Prix, the highest of six prize levels, and
+              Carnegie Hall invitation.
+            </li>
+            <li>Bradshaw & Buono International · fourth of 204 applicants.</li>
+            <li>
+              International Grand Prix Piano Competition · semifinalist, with an
+              average jury score of 93/100.
+            </li>
+          </ul>
+        </article>
+        <article class="split">
+          <h3>Poker, chess & games</h3>
+          <ul>
+            <li>
+              Stanford–Berkeley Poker Tournament · 14th of 150+ and
+              second-ranked female player in 2025. Top 70 of 240+ and
+              fifth-ranked female player in 2024.
+            </li>
+            <li>
+              SoCal Poker Tournament · 19th of 120+ and fourth-ranked female
+              player in person. Top 30 of 100 online.
+            </li>
+            <li>
+              SIG Poker Showdown · 26th of 108+. SIG Discovery Day · two Liar’s
+              Dice wins.
+            </li>
+            <li>
+              PokerNow · three sit-and-go wins and 297th of 6,114 in season
+              five.
+            </li>
+            <li>
+              Chess.com · 11th of 204 in Crystal Division and third of 50 in
+              Elite Division.
+            </li>
+          </ul>
+        </article>
+      </section>
+      <aside class="split">
+        <h3>Coursework & interests</h3>
+        <p>
+          My coursework spans vision, NLP, reinforcement learning, autonomous
+          systems, networking and real analysis. I work in Python, PyTorch,
+          NumPy, C++, Go, Swift and SQL.
+        </p>
+        <h3>Outside the lab</h3>
+        <p>
+          I minor in music, play classical piano, compose rap and EDM, and
+          organize poker games.
+        </p>
+      </aside>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>I’m open to AI research and research engineering opportunities.</p>
+        <div class="links">
+          <a href="mailto:julih@stanford.edu">julih@stanford.edu</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="profiles">
+        <a href="https://github.com/TheClassicTechno">GitHub</a
+        ><a href="https://x.com/juli_huang7">X</a
+        ><a href="mailto:julih@stanford.edu">Email</a
+        ><a href="https://scholar.google.com/citations?user=RNblwp0AAAAJ"
+          >Google Scholar</a
+        ><a href="https://www.linkedin.com/in/juliahuang-/">LinkedIn</a
+        ><a href="https://openreview.net/profile?id=~Juli_Huang1">OpenReview</a
+        ><a href="https://medium.com/@technojules">Medium</a
+        ><a href="https://julihuang.substack.com/">Substack</a
+        ><a href="https://devpost.com/technojules">Devpost</a
+        ><a href="#awards">Awards</a>
+      </div>
+      <small
+        >© 2026 Juli Huang · Set in Newsreader, DM Sans &amp; IBM Plex
+        Mono</small
+      >
+    </footer>
+  </body>
+</html>
